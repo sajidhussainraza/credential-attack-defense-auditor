@@ -1,0 +1,221 @@
+{
+  "tool": "credential-attack-defense-auditor",
+  "version": "1.0.0",
+  "title": "Credential Attack Defense Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "identity-system-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "identity-system-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "identity-system-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "identity-system-1",
+      "id": "breached_password_screening",
+      "title": "No breached-password screening",
+      "detail": "Reused breached passwords fall to stuffing lists instantly.",
+      "fix": "Screen new passwords against breached corpora."
+    },
+    {
+      "severity": "critical",
+      "subject": "identity-system-1",
+      "id": "mfa_coverage_complete",
+      "title": "MFA coverage incomplete",
+      "detail": "One unprotected account is the spraying target that lands.",
+      "fix": "Enforce phishing-resistant MFA on every account, no exceptions."
+    },
+    {
+      "severity": "critical",
+      "subject": "identity-system-2",
+      "id": "breached_password_screening",
+      "title": "No breached-password screening",
+      "detail": "Reused breached passwords fall to stuffing lists instantly.",
+      "fix": "Screen new passwords against breached corpora."
+    },
+    {
+      "severity": "critical",
+      "subject": "identity-system-2",
+      "id": "mfa_coverage_complete",
+      "title": "MFA coverage incomplete",
+      "detail": "One unprotected account is the spraying target that lands.",
+      "fix": "Enforce phishing-resistant MFA on every account, no exceptions."
+    },
+    {
+      "severity": "critical",
+      "subject": "identity-system-3",
+      "id": "breached_password_screening",
+      "title": "No breached-password screening",
+      "detail": "Reused breached passwords fall to stuffing lists instantly.",
+      "fix": "Screen new passwords against breached corpora."
+    },
+    {
+      "severity": "critical",
+      "subject": "identity-system-3",
+      "id": "mfa_coverage_complete",
+      "title": "MFA coverage incomplete",
+      "detail": "One unprotected account is the spraying target that lands.",
+      "fix": "Enforce phishing-resistant MFA on every account, no exceptions."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-1",
+      "id": "impossible_travel_detection",
+      "title": "No impossible-travel detection",
+      "detail": "Stolen sessions surface as impossible geography first.",
+      "fix": "Alert and step up authentication on impossible travel."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-1",
+      "id": "lockout_policy_balanced",
+      "title": "Lockout policy missing or abusable",
+      "detail": "No lockout invites guessing; naive lockout enables DoS.",
+      "fix": "Use smart lockout that resists both guessing and denial."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-1",
+      "id": "rate_limiting_enforced",
+      "title": "Login rate limiting not enforced",
+      "detail": "Unthrottled endpoints invite high-volume spraying.",
+      "fix": "Rate-limit by account, IP and device with progressive delays."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-2",
+      "id": "impossible_travel_detection",
+      "title": "No impossible-travel detection",
+      "detail": "Stolen sessions surface as impossible geography first.",
+      "fix": "Alert and step up authentication on impossible travel."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-2",
+      "id": "lockout_policy_balanced",
+      "title": "Lockout policy missing or abusable",
+      "detail": "No lockout invites guessing; naive lockout enables DoS.",
+      "fix": "Use smart lockout that resists both guessing and denial."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-2",
+      "id": "rate_limiting_enforced",
+      "title": "Login rate limiting not enforced",
+      "detail": "Unthrottled endpoints invite high-volume spraying.",
+      "fix": "Rate-limit by account, IP and device with progressive delays."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-3",
+      "id": "impossible_travel_detection",
+      "title": "No impossible-travel detection",
+      "detail": "Stolen sessions surface as impossible geography first.",
+      "fix": "Alert and step up authentication on impossible travel."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-3",
+      "id": "lockout_policy_balanced",
+      "title": "Lockout policy missing or abusable",
+      "detail": "No lockout invites guessing; naive lockout enables DoS.",
+      "fix": "Use smart lockout that resists both guessing and denial."
+    },
+    {
+      "severity": "high",
+      "subject": "identity-system-3",
+      "id": "rate_limiting_enforced",
+      "title": "Login rate limiting not enforced",
+      "detail": "Unthrottled endpoints invite high-volume spraying.",
+      "fix": "Rate-limit by account, IP and device with progressive delays."
+    },
+    {
+      "severity": "medium",
+      "subject": "identity-system-1",
+      "id": "legacy_auth_disabled",
+      "title": "Legacy authentication still enabled",
+      "detail": "Legacy protocols bypass MFA entirely.",
+      "fix": "Disable legacy auth or scope it to named exceptions."
+    },
+    {
+      "severity": "medium",
+      "subject": "identity-system-1",
+      "id": "spray_detection_alerting",
+      "title": "No password-spray detection",
+      "detail": "Low-and-slow spraying hides under per-account thresholds.",
+      "fix": "Detect spraying patterns across accounts and sources."
+    },
+    {
+      "severity": "medium",
+      "subject": "identity-system-2",
+      "id": "legacy_auth_disabled",
+      "title": "Legacy authentication still enabled",
+      "detail": "Legacy protocols bypass MFA entirely.",
+      "fix": "Disable legacy auth or scope it to named exceptions."
+    },
+    {
+      "severity": "medium",
+      "subject": "identity-system-2",
+      "id": "spray_detection_alerting",
+      "title": "No password-spray detection",
+      "detail": "Low-and-slow spraying hides under per-account thresholds.",
+      "fix": "Detect spraying patterns across accounts and sources."
+    },
+    {
+      "severity": "medium",
+      "subject": "identity-system-3",
+      "id": "legacy_auth_disabled",
+      "title": "Legacy authentication still enabled",
+      "detail": "Legacy protocols bypass MFA entirely.",
+      "fix": "Disable legacy auth or scope it to named exceptions."
+    },
+    {
+      "severity": "medium",
+      "subject": "identity-system-3",
+      "id": "spray_detection_alerting",
+      "title": "No password-spray detection",
+      "detail": "Low-and-slow spraying hides under per-account thresholds.",
+      "fix": "Detect spraying patterns across accounts and sources."
+    },
+    {
+      "severity": "low",
+      "subject": "identity-system-1",
+      "id": "recovery_flow_hardened",
+      "title": "Account recovery flow not hardened",
+      "detail": "Recovery is the MFA bypass attackers ask for politely.",
+      "fix": "Harden helpdesk and self-service recovery verification."
+    },
+    {
+      "severity": "low",
+      "subject": "identity-system-2",
+      "id": "recovery_flow_hardened",
+      "title": "Account recovery flow not hardened",
+      "detail": "Recovery is the MFA bypass attackers ask for politely.",
+      "fix": "Harden helpdesk and self-service recovery verification."
+    },
+    {
+      "severity": "low",
+      "subject": "identity-system-3",
+      "id": "recovery_flow_hardened",
+      "title": "Account recovery flow not hardened",
+      "detail": "Recovery is the MFA bypass attackers ask for politely.",
+      "fix": "Harden helpdesk and self-service recovery verification."
+    }
+  ]
+}

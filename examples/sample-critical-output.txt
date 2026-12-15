@@ -1,0 +1,86 @@
+Credential Attack Defense Auditor
+=================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - identity-system-1: 0.0/100 (critical)
+  - identity-system-2: 0.0/100 (high)
+  - identity-system-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] identity-system-1: No breached-password screening
+  Reused breached passwords fall to stuffing lists instantly.
+  Fix: Screen new passwords against breached corpora.
+[CRITICAL] identity-system-1: MFA coverage incomplete
+  One unprotected account is the spraying target that lands.
+  Fix: Enforce phishing-resistant MFA on every account, no exceptions.
+[CRITICAL] identity-system-2: No breached-password screening
+  Reused breached passwords fall to stuffing lists instantly.
+  Fix: Screen new passwords against breached corpora.
+[CRITICAL] identity-system-2: MFA coverage incomplete
+  One unprotected account is the spraying target that lands.
+  Fix: Enforce phishing-resistant MFA on every account, no exceptions.
+[CRITICAL] identity-system-3: No breached-password screening
+  Reused breached passwords fall to stuffing lists instantly.
+  Fix: Screen new passwords against breached corpora.
+[CRITICAL] identity-system-3: MFA coverage incomplete
+  One unprotected account is the spraying target that lands.
+  Fix: Enforce phishing-resistant MFA on every account, no exceptions.
+[HIGH] identity-system-1: No impossible-travel detection
+  Stolen sessions surface as impossible geography first.
+  Fix: Alert and step up authentication on impossible travel.
+[HIGH] identity-system-1: Lockout policy missing or abusable
+  No lockout invites guessing; naive lockout enables DoS.
+  Fix: Use smart lockout that resists both guessing and denial.
+[HIGH] identity-system-1: Login rate limiting not enforced
+  Unthrottled endpoints invite high-volume spraying.
+  Fix: Rate-limit by account, IP and device with progressive delays.
+[HIGH] identity-system-2: No impossible-travel detection
+  Stolen sessions surface as impossible geography first.
+  Fix: Alert and step up authentication on impossible travel.
+[HIGH] identity-system-2: Lockout policy missing or abusable
+  No lockout invites guessing; naive lockout enables DoS.
+  Fix: Use smart lockout that resists both guessing and denial.
+[HIGH] identity-system-2: Login rate limiting not enforced
+  Unthrottled endpoints invite high-volume spraying.
+  Fix: Rate-limit by account, IP and device with progressive delays.
+[HIGH] identity-system-3: No impossible-travel detection
+  Stolen sessions surface as impossible geography first.
+  Fix: Alert and step up authentication on impossible travel.
+[HIGH] identity-system-3: Lockout policy missing or abusable
+  No lockout invites guessing; naive lockout enables DoS.
+  Fix: Use smart lockout that resists both guessing and denial.
+[HIGH] identity-system-3: Login rate limiting not enforced
+  Unthrottled endpoints invite high-volume spraying.
+  Fix: Rate-limit by account, IP and device with progressive delays.
+[MEDIUM] identity-system-1: Legacy authentication still enabled
+  Legacy protocols bypass MFA entirely.
+  Fix: Disable legacy auth or scope it to named exceptions.
+[MEDIUM] identity-system-1: No password-spray detection
+  Low-and-slow spraying hides under per-account thresholds.
+  Fix: Detect spraying patterns across accounts and sources.
+[MEDIUM] identity-system-2: Legacy authentication still enabled
+  Legacy protocols bypass MFA entirely.
+  Fix: Disable legacy auth or scope it to named exceptions.
+[MEDIUM] identity-system-2: No password-spray detection
+  Low-and-slow spraying hides under per-account thresholds.
+  Fix: Detect spraying patterns across accounts and sources.
+[MEDIUM] identity-system-3: Legacy authentication still enabled
+  Legacy protocols bypass MFA entirely.
+  Fix: Disable legacy auth or scope it to named exceptions.
+[MEDIUM] identity-system-3: No password-spray detection
+  Low-and-slow spraying hides under per-account thresholds.
+  Fix: Detect spraying patterns across accounts and sources.
+[LOW] identity-system-1: Account recovery flow not hardened
+  Recovery is the MFA bypass attackers ask for politely.
+  Fix: Harden helpdesk and self-service recovery verification.
+[LOW] identity-system-2: Account recovery flow not hardened
+  Recovery is the MFA bypass attackers ask for politely.
+  Fix: Harden helpdesk and self-service recovery verification.
+[LOW] identity-system-3: Account recovery flow not hardened
+  Recovery is the MFA bypass attackers ask for politely.
+  Fix: Harden helpdesk and self-service recovery verification.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,identity-system-1,mfa_coverage_complete,MFA coverage incomplete,One unprotected account is the spraying target that lands.,"Enforce phishing-resistant MFA on every account, no exceptions.",47.7,D,UNGUARDED
+critical,identity-system-2,breached_password_screening,No breached-password screening,Reused breached passwords fall to stuffing lists instantly.,Screen new passwords against breached corpora.,47.7,D,UNGUARDED
+critical,identity-system-3,mfa_coverage_complete,MFA coverage incomplete,One unprotected account is the spraying target that lands.,"Enforce phishing-resistant MFA on every account, no exceptions.",47.7,D,UNGUARDED
+high,identity-system-1,impossible_travel_detection,No impossible-travel detection,Stolen sessions surface as impossible geography first.,Alert and step up authentication on impossible travel.,47.7,D,UNGUARDED
+high,identity-system-1,rate_limiting_enforced,Login rate limiting not enforced,Unthrottled endpoints invite high-volume spraying.,"Rate-limit by account, IP and device with progressive delays.",47.7,D,UNGUARDED
+high,identity-system-2,lockout_policy_balanced,Lockout policy missing or abusable,No lockout invites guessing; naive lockout enables DoS.,Use smart lockout that resists both guessing and denial.,47.7,D,UNGUARDED
+high,identity-system-3,impossible_travel_detection,No impossible-travel detection,Stolen sessions surface as impossible geography first.,Alert and step up authentication on impossible travel.,47.7,D,UNGUARDED
+high,identity-system-3,rate_limiting_enforced,Login rate limiting not enforced,Unthrottled endpoints invite high-volume spraying.,"Rate-limit by account, IP and device with progressive delays.",47.7,D,UNGUARDED
+medium,identity-system-1,spray_detection_alerting,No password-spray detection,Low-and-slow spraying hides under per-account thresholds.,Detect spraying patterns across accounts and sources.,47.7,D,UNGUARDED
+medium,identity-system-2,legacy_auth_disabled,Legacy authentication still enabled,Legacy protocols bypass MFA entirely.,Disable legacy auth or scope it to named exceptions.,47.7,D,UNGUARDED
+medium,identity-system-3,spray_detection_alerting,No password-spray detection,Low-and-slow spraying hides under per-account thresholds.,Detect spraying patterns across accounts and sources.,47.7,D,UNGUARDED
+low,identity-system-2,recovery_flow_hardened,Account recovery flow not hardened,Recovery is the MFA bypass attackers ask for politely.,Harden helpdesk and self-service recovery verification.,47.7,D,UNGUARDED

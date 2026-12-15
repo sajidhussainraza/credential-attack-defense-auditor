@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "identity_systems": [
+    {
+      "id": "identity-system-1",
+      "criticality": "critical",
+      "mfa_coverage_complete": true,
+      "breached_password_screening": true,
+      "rate_limiting_enforced": true,
+      "lockout_policy_balanced": true,
+      "impossible_travel_detection": true,
+      "legacy_auth_disabled": true,
+      "spray_detection_alerting": true,
+      "recovery_flow_hardened": true
+    },
+    {
+      "id": "identity-system-2",
+      "criticality": "high",
+      "mfa_coverage_complete": true,
+      "breached_password_screening": true,
+      "rate_limiting_enforced": true,
+      "lockout_policy_balanced": true,
+      "impossible_travel_detection": true,
+      "legacy_auth_disabled": true,
+      "spray_detection_alerting": true,
+      "recovery_flow_hardened": true
+    },
+    {
+      "id": "identity-system-3",
+      "criticality": "medium",
+      "mfa_coverage_complete": true,
+      "breached_password_screening": true,
+      "rate_limiting_enforced": true,
+      "lockout_policy_balanced": true,
+      "impossible_travel_detection": true,
+      "legacy_auth_disabled": true,
+      "spray_detection_alerting": true,
+      "recovery_flow_hardened": true
+    }
+  ]
+}

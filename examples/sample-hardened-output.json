@@ -1,0 +1,28 @@
+{
+  "tool": "credential-attack-defense-auditor",
+  "version": "1.0.0",
+  "title": "Credential Attack Defense Auditor",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "identity-system-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "identity-system-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "identity-system-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}
